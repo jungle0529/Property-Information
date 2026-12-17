@@ -1,12 +1,61 @@
 {
-  "generatedAt": "2026-12-17T00:48:37.321Z",
+  "generatedAt": "2026-12-17T06:58:21.844Z",
   "items": [
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "대우건설, 천안 ‘두정역 푸르지오 그랑피크’ 1438가구 분양",
-      "link": "https://www.khan.co.kr/article/202612161543001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "'145억→432억'…원빈·이나영 부부 빌딩, 287억 뛰었다 [집코노미-핫!부동산]",
+      "link": "https://www.hankyung.com/article/2026121763157",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "\"72억 아파트가 58억에\"…서울 집값 '하락 도미노' 시작되나",
+      "link": "https://www.hankyung.com/article/2026121760076",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "IPARK현산, '의정부역 센트럴 아이파크 2단지' 내년 1월 분양",
+      "link": "https://www.hankyung.com/article/202612176249i",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "라인·동양장학재단, 광주 남구 고교생 90명에 장학금",
+      "link": "https://www.hankyung.com/article/202612176238i",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "광진구 자양7구역 최고 45층 1065가구로 재건축",
+      "link": "https://www.hankyung.com/article/202612175730i",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "주택연금·안심신탁 동시가입 허용…월 463만원 '따박따박'",
+      "link": "https://www.hankyung.com/article/202612175758i",
+      "date": "2026-12-17"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "\"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\"",
+      "link": "https://www.hankyung.com/article/2026121753296",
+      "date": "2026-12-16"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "우오현 SM그룹 회장 \"AI·로봇이 바꿀 건설현장…협력사와 기술 혁신\"",
+      "link": "https://www.hankyung.com/article/202612175320i",
+      "date": "2026-12-16"
     }
   ]
 }

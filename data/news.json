@@ -1,33 +1,61 @@
 {
-  "generatedAt": "2026-12-22T07:24:27.442Z",
+  "generatedAt": "2026-12-22T15:40:25.422Z",
   "items": [
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "[2027 경제정책]정부, 공적 주택 30조 등 K양극화 완화에 내년 50조 투입···경제성장률 3.9% 전망",
-      "link": "https://www.khan.co.kr/article/202612221039001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "만 39세도 청년 버팀목대출…수도권 전셋집 4억까지 가능",
+      "link": "https://www.hankyung.com/article/2026122261081",
+      "date": "2026-12-22"
     },
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "1기 신도시 재건축 9만9017가구 확정 ‘4배 증가’",
-      "link": "https://www.khan.co.kr/article/202612212110025/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "혼자 살아도 비좁은 원룸…최대 19㎡로 넓어진다",
+      "link": "https://www.hankyung.com/article/2026122261091",
+      "date": "2026-12-22"
     },
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "주택연금 가입하니 월수입 40% 늘었다…평균 127만원 수령",
-      "link": "https://www.khan.co.kr/article/202612212027015/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "비어있는 공공임대 누구나 입주 가능",
+      "link": "https://www.hankyung.com/article/2026122262131",
+      "date": "2026-12-22"
     },
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "1기 신도시 재건축 문 넓힌다…특별정비구역 내년 9만9000가구, 계획의 4배",
-      "link": "https://www.khan.co.kr/article/202612211727001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "월소득 1299만원도 공공임대 입주…중산층에 문턱 낮춘다",
+      "link": "https://www.hankyung.com/article/2026122261101",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "20년 만에 층수 제한 풀렸다…고려대 옆 동네의 '대변신'",
+      "link": "https://www.hankyung.com/article/2026122260111",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "11월 서울 아파트 실거래, 매매·전월세 '동반 감소'",
+      "link": "https://www.hankyung.com/article/2026122260081",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "\"타워팰리스 승강기 교체에 95억\"…건축가가 짚은 초고층 수선비",
+      "link": "https://www.hankyung.com/article/2026122260367",
+      "date": "2026-12-22"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "경부선 서울역 구간 등 12곳 철도부지 지하화",
+      "link": "https://www.hankyung.com/article/2026122259981",
+      "date": "2026-12-22"
     }
   ]
 }

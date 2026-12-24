@@ -1,26 +1,61 @@
 {
-  "generatedAt": "2026-12-23T21:51:38.432Z",
+  "generatedAt": "2026-12-24T02:18:36.343Z",
   "items": [
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "“금리 0.75%P 올리면 서울 아파트 10% 내린다”",
-      "link": "https://www.khan.co.kr/article/202612232021005/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "\"플랜트 경쟁력 제고\"…DL이앤씨, 플랜트 임원 4명 신규 선임",
+      "link": "https://www.hankyung.com/article/202612240223i",
+      "date": "2026-12-24"
     },
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "한은 “금리 0.75%p 인상시 1년 후 서울 아파트값 10% 하락 효과”",
-      "link": "https://www.khan.co.kr/article/202612231427001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "\"가치 오를 것\"…청약 대박 난 단지 10곳 중 7곳은 '역세권'",
+      "link": "https://www.hankyung.com/article/2026122400766",
+      "date": "2026-12-24"
     },
     {
-      "source": "경향신문",
+      "source": "한국경제",
       "tag": "부동산",
-      "title": "속도내는 강남 재건축···강남구, 대한민국 도시행정 대상 수상",
-      "link": "https://www.khan.co.kr/article/202612230824001/?utm_source=khan_rss&amp;utm_medium=rss&amp;utm_campaign=economy_news",
-      "date": ""
+      "title": "LH, 건설문화 혁신 우수사례 12건 선정…현장 댄스 릴레이도",
+      "link": "https://www.hankyung.com/article/202612240154i",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "LH 임대주택 고장, 사진 2장 올리면 AI가 24시간 접수",
+      "link": "https://www.hankyung.com/article/202612240127i",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "한화 건설부문, '서울형 친환경 공사장' 3개 부문 서울시장 표창",
+      "link": "https://www.hankyung.com/article/202612240103i",
+      "date": "2026-12-24"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "반도체 공장 훈풍에…3분기 건설 계약 77.1조원, 28.4% 늘어",
+      "link": "https://www.hankyung.com/article/202612249670i",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "새 아파트엔 150대 넘는다는데…오래된 아파트엔 태부족",
+      "link": "https://www.hankyung.com/article/2026122495996",
+      "date": "2026-12-23"
+    },
+    {
+      "source": "한국경제",
+      "tag": "부동산",
+      "title": "개리, 서울 집값에 \"젊은 친구들이 어떻게 꿈을 갖겠나\"",
+      "link": "https://www.hankyung.com/article/202612249532H",
+      "date": "2026-12-23"
     }
   ]
 }
